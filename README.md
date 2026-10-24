@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @amr-fawzy
 - 👀 I’m interested in python
 - 🌱 I’m currently learning python
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+
+
 
 <!---
 amr-fawzy/amr-fawzy is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
